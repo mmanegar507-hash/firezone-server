@@ -1,0 +1,14 @@
+{
+  "name": "firezone-realtime-server",
+  "version": "1.0.0",
+  "description": "Ultra-low-latency Socket.io multiplayer server for FIREZONE PRO",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.19.2",
+    "socket.io": "^4.8.1"
+  }
+}
